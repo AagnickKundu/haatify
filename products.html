@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>All Products - Haatify</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo" aria-label="Haatify home"><i class='bx bx-basket'></i><span>Haatify</span></a>
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="index.html#categories">Categories</a>
+            <a class="active" href="products.html">Products</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#customers">Customers</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme"><i class='bx bx-moon'></i></button>
+            <button class="icon-btn cart-button" id="catalog-cart-open" type="button" aria-label="Open shopping cart"><i class='bx bx-shopping-bag'></i><span class="cart-count">0</span></button>
+            <button class="icon-btn menu-icon" id="menu-icon" type="button" aria-label="Open menu"><i class='bx bx-menu'></i></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog section">
+            <a href="index.html" class="text-link catalog-back"><i class='bx bx-left-arrow-alt'></i> Back to Haatify</a>
+            <div class="heading">
+                <div><span class="section-kicker">The complete market</span><h2>All <em>products</em></h2></div>
+                <label class="search-box"><i class='bx bx-search'></i><input id="catalog-search" type="search" placeholder="Search products"></label>
+            </div>
+            <div class="filter-pills" id="catalog-filters">
+                <button class="active" type="button" data-filter="All">All</button>
+                <button type="button" data-filter="Fruits">Fruits</button>
+                <button type="button" data-filter="Vegetables">Vegetables</button>
+                <button type="button" data-filter="Drinks">Drinks</button>
+                <button type="button" data-filter="Fresh Nuts">Nuts</button>
+                <button type="button" data-filter="Spices">Spices</button>
+                <button type="button" data-filter="Dairy">Dairy</button>
+                <button type="button" data-filter="Staples">Staples</button>
+            </div>
+            <div class="products-container" id="catalog-grid"></div>
+        </section>
+    </main>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+        <div class="drawer-head"><div><span class="section-kicker">Your basket</span><h2>Shopping cart</h2></div><button class="icon-btn" id="cart-close" type="button" aria-label="Close cart"><i class='bx bx-x'></i></button></div>
+        <div class="cart-items" id="catalog-cart-items"></div>
+        <div class="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="catalog-subtotal">₹0.00</strong></div><p>Continue to checkout on Haatify.</p><a class="checkout-btn" href="index.html#products" id="catalog-checkout">Continue shopping <i class='bx bx-right-arrow-alt'></i></a></div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="catalog.js"></script>
+</body>
+</html>
